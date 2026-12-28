@@ -139,7 +139,7 @@ public class Main {
                 BankaAccount gonderen = null;
                 BankaAccount alici = null;
 
-                for (int i = 0; i < hesaplar.size(); i++) { // burada listeden hangisi olduğunu buluyoruz. AI başka şekilde garip kodlar yazdı ben gittim forla yaptım onu nalamaıdm zaten
+                for (int i = 0; i < hesaplar.size(); i++) { // burada listeden hangisi olduğunu buluyoruz.
                     if (hesaplar.get(i).hesap_no == paragonderenNo) {
                         gonderen = hesaplar.get(i);
                     } // buralarda da hesapları eşleştrirnce değişkenlere atıyoruz hangisi olduğunu bulalım diye
